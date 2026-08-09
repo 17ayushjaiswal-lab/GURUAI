@@ -1,0 +1,9 @@
+{
+  "name": "GURUAI",
+  "short_name": "GURUAI",
+  "description": "Your multitasking AI assistant",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f6f7fb",
+  "theme_color": "#5b4df6"
+}
